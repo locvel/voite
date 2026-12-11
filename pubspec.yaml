@@ -26,12 +26,12 @@ dependencies:
       ref: a745ade989e89f88d91663a0a34695fa943a50b0
   flutter_riverpod: 3.5.0
   riverpod_annotation: 4.0.8
-  go_router: 18.1.4
+  go_router: 18.2.0
   dio: 5.11.1
   flutter_secure_storage: 11.2.0
   sqflite_sqlcipher: 3.4.1
   flutter_foreground_task: 11.0.3
-  flutter_local_notifications: 23.0.3
+  flutter_local_notifications: 23.0.4
   audio_session: 0.2.4
   path_provider: 2.1.6
   path: 1.9.1
